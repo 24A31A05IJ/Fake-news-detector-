@@ -1,0 +1,8 @@
+flask
+scikit-learn
+pandas
+numpy
+joblib
+nltk
+requests
+python-dotenv
